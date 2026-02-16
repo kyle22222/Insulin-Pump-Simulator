@@ -1,0 +1,15 @@
+﻿@startuml
+actor User
+participant Simulator
+participant Cartridge
+participant Device
+participant Display
+
+
+User -> Simulator : requestInsulinDelivery()
+Simulator -> Cartridge : getRemainingInsulin()
+Cartridge --> Simulator : 0
+Simulator -> Device : setDeviceStatus(ERROR_CARTRIDGE_EMPTY)
+Device -> Display : showMessage("Cartridge Empty")
+Device -> Device : stopInsulinDelivery()
+@enduml

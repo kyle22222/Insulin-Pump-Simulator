@@ -1,0 +1,84 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:137.0) Gecko/20100101 Firefox/137.0" version="26.2.13">
+  <diagram name="Page-1" id="-lQ3xg-UIZL9Dzo10NMl">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SG8SMTn6UuO6b7BpChnN-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SG8SMTn6UuO6b7BpChnN-1" target="SG8SMTn6UuO6b7BpChnN-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SG8SMTn6UuO6b7BpChnN-1" value="" style="ellipse;fillColor=strokeColor;html=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="380" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="SG8SMTn6UuO6b7BpChnN-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="SG8SMTn6UuO6b7BpChnN-2" target="SG8SMTn6UuO6b7BpChnN-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SG8SMTn6UuO6b7BpChnN-7" value="[playButtonPressed]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" connectable="0" vertex="1" parent="SG8SMTn6UuO6b7BpChnN-6">
+          <mxGeometry x="-0.0444" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SG8SMTn6UuO6b7BpChnN-2" value="Paused" style="html=1;align=center;verticalAlign=top;rounded=1;absoluteArcSize=1;arcSize=10;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="310" y="375" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="SG8SMTn6UuO6b7BpChnN-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="SG8SMTn6UuO6b7BpChnN-3" target="SG8SMTn6UuO6b7BpChnN-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SG8SMTn6UuO6b7BpChnN-10" value="[pauseButtonPressed]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" connectable="0" vertex="1" parent="SG8SMTn6UuO6b7BpChnN-9">
+          <mxGeometry x="0.0286" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SG8SMTn6UuO6b7BpChnN-3" value="Simulating Next Timestep" style="html=1;align=center;verticalAlign=top;rounded=1;absoluteArcSize=1;arcSize=10;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="620" y="375" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="SG8SMTn6UuO6b7BpChnN-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="SG8SMTn6UuO6b7BpChnN-11" target="SG8SMTn6UuO6b7BpChnN-14">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="950" y="395" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SG8SMTn6UuO6b7BpChnN-15" value="&lt;div&gt;endSimulation&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" connectable="0" vertex="1" parent="SG8SMTn6UuO6b7BpChnN-13">
+          <mxGeometry x="-0.0818" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SG8SMTn6UuO6b7BpChnN-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.854;exitY=0.995;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="SG8SMTn6UuO6b7BpChnN-11" target="SG8SMTn6UuO6b7BpChnN-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SG8SMTn6UuO6b7BpChnN-21" value="[ updateState ]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" connectable="0" vertex="1" parent="SG8SMTn6UuO6b7BpChnN-17">
+          <mxGeometry x="0.134" y="3" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SG8SMTn6UuO6b7BpChnN-11" value="Timestep Processing Loop" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=160;" vertex="1" parent="1">
+          <mxGeometry x="260" y="270" width="590" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="SG8SMTn6UuO6b7BpChnN-14" value="" style="ellipse;html=1;shape=endState;fillColor=strokeColor;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="380" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="SG8SMTn6UuO6b7BpChnN-16" value="updateState" style="html=1;align=center;verticalAlign=top;rounded=1;absoluteArcSize=1;arcSize=10;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="430" y="690" width="170" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="SG8SMTn6UuO6b7BpChnN-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.033;entryY=1.005;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.25;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="SG8SMTn6UuO6b7BpChnN-16" target="SG8SMTn6UuO6b7BpChnN-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SG8SMTn6UuO6b7BpChnN-19" value="stateUpdated" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" connectable="0" vertex="1" parent="SG8SMTn6UuO6b7BpChnN-18">
+          <mxGeometry x="0.076" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SG8SMTn6UuO6b7BpChnN-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=oval;endFill=0;" edge="1" parent="1" source="SG8SMTn6UuO6b7BpChnN-22">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="750" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SG8SMTn6UuO6b7BpChnN-22" value="updateState can change many parts of the sim, e.g:&lt;br&gt;&lt;br&gt;chargeBatteryToFull, changeBloodGlucose, replaceInsulinCartridge " style="shape=note2;boundedLbl=1;whiteSpace=wrap;html=1;size=25;verticalAlign=top;align=center;" vertex="1" parent="1">
+          <mxGeometry x="780" y="650" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="aaqpCg8XRy405-7t6Z_c-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SG8SMTn6UuO6b7BpChnN-3" target="SG8SMTn6UuO6b7BpChnN-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

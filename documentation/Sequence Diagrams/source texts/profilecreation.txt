@@ -1,0 +1,135 @@
+﻿title Profile Creation
+
+
+
+
+
+
+
+
+participant HomePage
+participant PageWindow
+participant Options1
+participant MyPump1
+participant Personal Profiles1
+participant Device
+participant Profile
+participant Personal Profiles2
+participant TimedSettings1
+participant TimedSettings2
+participant TimedSettings3
+participant TimedSettings4
+participant BolusSettings1
+participant BolusSettings2
+
+
+HomePage->HomePage: [CLICKED] optionsButton
+activate HomePage
+HomePage->PageWindow: emit setPage("options1")
+deactivate HomePage
+activate PageWindow
+PageWindow->PageWindow: setCurrentWidget(m_pageMap["options1"])
+deactivate PageWindow
+
+
+Options1->Options1: [CLICKED] myPumpButton
+activate Options1
+Options1->PageWindow: emit setPage("mypump1")
+deactivate Options1
+
+
+MyPump1->MyPump1: [CLICKED] personalProfilesButton
+activate MyPump1
+MyPump1->PageWindow: emit setPage("profiles1")
+deactivate MyPump1
+
+
+Personal Profiles1->Personal Profiles1: [CLICKED] newButton
+activate Personal Profiles1
+Personal Profiles1->PageWindow: emit setPage("profiles2")
+
+
+
+
+Personal Profiles1->Device: createProfile(name)
+activate Device
+Device->Profile: new Profile
+deactivate Device
+deactivate Personal Profiles1
+
+
+Personal Profiles2->Personal Profiles2: [CLICKED] editTimed
+activate Personal Profiles2
+Personal Profiles2->PageWindow: emit setPage("timedsettings1")
+deactivate Personal Profiles2
+
+
+activate TimedSettings1
+TimedSettings1->TimedSettings1: setBasal(float)
+TimedSettings1->TimedSettings1: setCorrectionFactor(int)
+TimedSettings1->TimedSettings1: setCarbRatio(int, int)
+TimedSettings1->TimedSettings1: setTargetBG(float)
+deactivate TimedSettings1
+
+
+TimedSettings1->TimedSettings1: [CLICKED] okButton
+activate TimedSettings1
+TimedSettings1->PageWindow: emit setPage("timedsettings2")
+deactivate TimedSettings1
+
+
+TimedSettings2->TimedSettings2: [CLICKED] okButton
+activate TimedSettings2
+TimedSettings2->PageWindow: emit setPage("timedsettings4")
+TimedSettings2->Profile: setProfileValues()
+deactivate TimedSettings2
+
+
+TimedSettings4->TimedSettings4: addTimeSegment()
+activate TimedSettings4
+TimedSettings4->TimedSettings4: setStartTime()
+deactivate TimedSettings4
+
+
+TimedSettings4->TimedSettings4: [CLICKED] okButton
+activate TimedSettings4
+TimedSettings4->PageWindow: emit setPage("profiles2")
+TimedSettings4->Profile: setProfileValues()
+deactivate TimedSettings4
+
+
+Personal Profiles2->Personal Profiles2: [CLICKED] editBolus
+activate Personal Profiles2
+Personal Profiles2->PageWindow: emit setPage("bolusSettings1")
+deactivate Personal Profiles2
+
+
+activate BolusSettings1
+BolusSettings1->BolusSettings1: setInsulinDuration(int)
+BolusSettings1->BolusSettings1: setMaxBolus(int)
+BolusSettings1->BolusSettings1: setCarbohydratesMonitoring(bool)
+deactivate BolusSettings1
+
+
+
+
+BolusSettings1->BolusSettings1: [CLICKED] okButton
+activate BolusSettings1
+BolusSettings1->PageWindow: emit setPage("bolusSettings2")
+deactivate BolusSettings1
+
+
+
+
+BolusSettings2->BolusSettings2: [CLICKED] okButton
+activate BolusSettings2
+BolusSettings2->PageWindow: emit setPage("profiles2")
+BolusSettings2->Profile: setProfileValues()
+deactivate BolusSettings2
+
+
+Personal Profiles2->Personal Profiles2: [CLICKED] okButton
+activate Personal Profiles2
+Personal Profiles2->Device: addProfile(Profile)
+Personal Profiles2->PageWindow: emit setPage("HOME")
+deactivate Personal Profiles2

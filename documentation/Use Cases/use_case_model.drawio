@@ -1,0 +1,67 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.4 Chrome/128.0.6613.186 Electron/32.2.5 Safari/537.36" version="26.0.4">
+  <diagram name="Page-1" id="j6jYiVdUv0m5baQmCsi0">
+    <mxGraphModel dx="1632" dy="1588" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="AZioRVjLDD5B-ygwPQql-2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="-390" y="-153" width="819" height="565" as="geometry" />
+        </mxCell>
+        <mxCell id="AZioRVjLDD5B-ygwPQql-3" value="&lt;div&gt;Insulin Pump Usage&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-382" y="-136" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="AZioRVjLDD5B-ygwPQql-12" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=none;endFill=0;" parent="1" source="AZioRVjLDD5B-ygwPQql-4" target="AZioRVjLDD5B-ygwPQql-9" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AZioRVjLDD5B-ygwPQql-13" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=none;endFill=0;" parent="1" source="AZioRVjLDD5B-ygwPQql-4" target="AZioRVjLDD5B-ygwPQql-5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AZioRVjLDD5B-ygwPQql-14" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=none;endFill=0;" parent="1" source="AZioRVjLDD5B-ygwPQql-4" target="AZioRVjLDD5B-ygwPQql-7" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AZioRVjLDD5B-ygwPQql-15" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=none;endFill=0;" parent="1" source="AZioRVjLDD5B-ygwPQql-4" target="AZioRVjLDD5B-ygwPQql-10" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AZioRVjLDD5B-ygwPQql-16" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=none;endFill=0;" parent="1" source="AZioRVjLDD5B-ygwPQql-4" target="AZioRVjLDD5B-ygwPQql-8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z-CYwJPfTxLk4PtuNSWT-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=none;startFill=0;" parent="1" source="AZioRVjLDD5B-ygwPQql-4" target="z-CYwJPfTxLk4PtuNSWT-1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z-CYwJPfTxLk4PtuNSWT-5" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=none;startFill=0;" parent="1" source="AZioRVjLDD5B-ygwPQql-4" target="z-CYwJPfTxLk4PtuNSWT-4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bywo7d79E456mbZC1lPo-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=none;endFill=0;" edge="1" parent="1" source="AZioRVjLDD5B-ygwPQql-4" target="bywo7d79E456mbZC1lPo-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AZioRVjLDD5B-ygwPQql-4" value="&lt;div&gt;Pump Simulation Admin&lt;/div&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="-40" y="85" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="AZioRVjLDD5B-ygwPQql-5" value="Automatic basal insulin administration" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="49" y="-53" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="AZioRVjLDD5B-ygwPQql-7" value="Viewing Pump Information and History" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="178" y="39" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="AZioRVjLDD5B-ygwPQql-8" value="Manually Administering Bolus" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-146" y="-41" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="AZioRVjLDD5B-ygwPQql-9" value="Pump Setup" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="26" y="216" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="AZioRVjLDD5B-ygwPQql-10" value="&lt;div&gt;Creating Personal Profiles&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-293" y="27" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="z-CYwJPfTxLk4PtuNSWT-1" value="Handling Pump Malfunctions (Error handling)" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="156" y="164" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="z-CYwJPfTxLk4PtuNSWT-4" value="&lt;div&gt;Logging Device Events&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-243" y="145" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="bywo7d79E456mbZC1lPo-1" value="&lt;div&gt;Simulating the Environment&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-148" y="225" width="120" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

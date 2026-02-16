@@ -1,0 +1,17 @@
+﻿@startuml
+actor User
+participant Simulator
+participant Battery
+participant Device
+participant Display
+
+
+User -> Simulator : start()
+loop every X seconds
+    Simulator -> Battery : getCharge()
+    Battery --> Simulator : 0
+    Simulator -> Device : setDeviceStatus(ERROR_BATTERY)
+    Device -> Display : showMessage("Battery Dead")
+    Device -> Device : stopInsulinDelivery()
+end
+@enduml

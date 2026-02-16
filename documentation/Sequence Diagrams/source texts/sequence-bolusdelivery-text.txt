@@ -1,0 +1,51 @@
+﻿title Basal Insulin Delivery
+
+
+participant Simulator
+participant Person
+participant CGM
+participant Device
+participant Display
+participant Profile
+participant Pump
+participant Cartridge
+
+
+Simulator->Person: changeBloodGlucose(glucose)
+Person->CGM
+
+
+loop Event Loop
+Person<-CGM:getBloodGlucose()
+activate Person
+activate CGM
+Person-->>CGM: float: bloodGlucose
+deactivate CGM
+deactivate Person
+
+
+CGM->Device: sendGlucoseSignal()
+
+
+Device->Profile: getProfile()
+
+
+Device->Device: calculateDosage()
+
+
+Device->Cartridge: getCartridgeLevel()
+
+
+Device->Pump: setInsulinFlowRate(float: flowrate)
+
+
+Pump->Person: pumpInsulin()
+
+
+Device->Display: updateDisplay()
+
+
+
+
+//loop end
+end
